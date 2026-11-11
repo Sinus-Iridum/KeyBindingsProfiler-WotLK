@@ -1,0 +1,5 @@
+KeyBindingsProfiler v1.00.000
+
+- Updated TOC to Interface 30300.
+- Added fork/maintainer metadata.
+- Fixed the GetBinding loop to use 1..GetNumBindings().

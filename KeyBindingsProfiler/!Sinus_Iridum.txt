@@ -1,0 +1,62 @@
+KeyBindingsProfiler for WoW 3.3.5a
+Maintainer: Sinus_Iridum
+GitHub profile: https://github.com/Sinus-Iridum
+Project page: https://github.com/Sinus-Iridum/KeyBindingsProfiler-WotLK
+
+v1.03.001
+- Added the full release history and the missing per-version changelogs.
+- Updated the release version and maintainer links.
+
+v1.03.000
+- Replaced the old dialog with a standalone window for profiles, the workbench,
+  recovery, and help.
+
+v1.02.002
+- Fixes false rollback caused by WotLK key spelling aliases and modifier-order
+  aliases.
+- Keeps transactional apply / verify / rollback safety from v1.02.000.
+- Modifier order is normalized (for example ALT-CTRL-X and CTRL-ALT-X are treated as
+  the same physical key).
+
+v1.02.001
+- Removed the v1.02.000 preflight rule that blocked restores when a saved binding
+  action was not returned by the current GetBinding() registry scan.
+- Exact and Merge restores now attempt those saved actions normally.
+- Preview no longer labels registry-missing actions as blocking/unrecognized actions.
+
+v1.02.000
+- Removed executable loadstring-based import entirely.
+- Added profile schema versioning and explicit migration.
+- Added Undo Profile button and /kbp undo <profile>.
+
+v1.01.001
+- Restored the standard WoW ## Version field to the verified original addon version:
+  1.2.
+- Added ## X-Fork-Version: 1.01.001 for the maintained fork release.
+- Added ## X-KeyBindingsProfilerBuild: WotLK 3.3.5a v1.01.001.
+
+v1.01.000
+- Added Export and Import buttons.
+- Added a Filter editbox above the profile list.
+- Added Protect/Unlock button.
+
+v1.00.002
+- Replaced the Profile name and New/copy name fields with fully custom editboxes.
+- Removed WotLK InputBoxTemplate from those fields to prevent texture bleed/patchy
+  black bars on transparent dialog backdrops.
+- Added a clean dark fill plus subtle 1px border for a ButtonForge-like look.
+
+v1.00.001
+- Added dark backing plates behind the GUI edit boxes so they render cleanly on the
+  custom dialog backdrop.
+- Added an in-frame scrollbar for the Profiles list.
+- Updated TOC build metadata to v1.00.001.
+
+v1.00.000
+- Updated TOC to Interface 30300.
+- Added fork/maintainer metadata.
+- Fixed the GetBinding loop to use 1..GetNumBindings().
+
+v1.2
+- Release details unavailable.
+

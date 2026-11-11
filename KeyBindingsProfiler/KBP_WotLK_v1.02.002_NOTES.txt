@@ -1,0 +1,20 @@
+Key Bindings Profiler - WotLK Fork v1.02.002
+
+Hotfix: WotLK-aware transactional verification
+
+- Keeps transactional apply / verify / rollback safety from v1.02.000.
+- Fixes false rollback caused by WotLK key spelling aliases and modifier-order aliases.
+- Verification now canonicalizes punctuation aliases such as [ / LEFTBRACKET, ' / APOSTROPHE, / / SLASH, etc.
+- Modifier order is normalized (for example ALT-CTRL-X and CTRL-ALT-X are treated as the same physical key).
+- Uses GetBindingKey() as an alternate readback when GetBindingAction() does not expose an assignment through the queried key spelling.
+- Addon-defined custom action strings that SetBinding() accepts but WotLK cannot reliably read back are no longer treated as automatic verification failures when there is no contradictory binding result.
+- Registered Blizzard bindings and direct CLICK/SPELL/ITEM/MACRO actions remain strictly verified.
+- Any contradictory readback or real SetBinding() failure still triggers rollback.
+- Verification failures now print concrete key/action mismatch lines (up to 10) instead of only a mismatch count.
+- Persistence is still checked after SaveBindings()/LoadBindings().
+- No profile, GUI, import/export, backup, or restore-target behavior was intentionally changed.
+
+Metadata:
+- Original compatibility-facing version remains ## Version: 1.2.
+- Fork release version is ## X-Fork-Version: 1.02.002.
+- Fork author/maintainer: Sinus_Iridum.

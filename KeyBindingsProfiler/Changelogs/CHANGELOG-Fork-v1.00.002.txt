@@ -1,0 +1,6 @@
+KeyBindingsProfiler v1.00.002
+
+- Replaced the Profile name and New/copy name fields with fully custom editboxes.
+- Removed WotLK InputBoxTemplate from those fields to prevent texture bleed/patchy
+  black bars on transparent dialog backdrops.
+- Added a clean dark fill plus subtle 1px border for a ButtonForge-like look.

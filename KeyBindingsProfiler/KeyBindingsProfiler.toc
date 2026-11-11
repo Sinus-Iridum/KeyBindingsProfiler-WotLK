@@ -1,0 +1,16 @@
+## X-GitHub-Repository: https://github.com/Sinus-Iridum/KeyBindingsProfiler-WotLK
+## X-GitHub: https://github.com/Sinus-Iridum
+## Interface: 30300
+## Title: Key Bindings Profiler |cff00ff00WotLK Fork|r
+## Notes: Standalone keybinding profile manager with safe restore, transfer, recovery, and a modern native WotLK GUI.
+## Version: 1.2
+## Author: zimeng
+## X-Fork-Version: 1.03.001
+## X-KeyBindingsProfilerBuild: WotLK 3.3.5a v1.03.001
+## X-Fork-Author: Sinus_Iridum
+## X-Maintainer: Sinus_Iridum
+## X-Original-Version: 1.2
+## X-Original-Author: zimeng
+## X-Original-Interface: 30200
+## SavedVariables: saved_keybindings
+KeyBindingsProfiler.lua

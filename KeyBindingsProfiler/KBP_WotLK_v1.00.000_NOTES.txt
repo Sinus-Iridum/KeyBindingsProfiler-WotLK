@@ -1,0 +1,36 @@
+Key Bindings Profiler - WotLK 3.3.5a v1.00.000
+
+Major fork update:
+- Updated TOC to Interface 30300.
+- Preserved original author/version/interface metadata.
+- Added fork/maintainer metadata.
+- Rewrote the addon core with local-safe helpers.
+- Fixed the GetBinding loop to use 1..GetNumBindings().
+- Profile names now preserve casing instead of being forced lowercase.
+- Added exact restore mode: clears current bindings first, then applies only saved keys.
+- Added merge restore mode: applies saved keys without clearing existing bindings.
+- Adds a restore point before restore, clear-all, and destructive operations.
+- Added /kbp restorelast.
+- Added profile copy and rename.
+- Added preview/diff output before restore.
+- Added current/account/character binding-set handling.
+- Added standalone GUI at /kbp or /kbp gui.
+- Clear Saved Profiles now keeps a profile backup, restorable with /kbp restoreprofiles.
+
+Slash commands:
+/kbp
+/kbp gui
+/kbp save <profile>
+/kbp restore <profile>
+/kbp merge <profile>
+/kbp preview <profile>
+/kbp restorelast
+/kbp copy <old> <new>
+/kbp rename <old> <new>
+/kbp delete <profile>
+/kbp list
+/kbp clear
+/kbp restoreprofiles
+/kbp help
+
+Exact restore is intended for users who removed default secondary binds and want them to stay removed.

@@ -1,0 +1,14 @@
+Key Bindings Profiler - WotLK Fork v1.01.001
+
+Metadata/versioning-policy correction only. Addon functionality is unchanged from accepted v1.01.000.
+
+- Restored the standard WoW ## Version field to the verified original addon version: 1.2.
+- Added ## X-Fork-Version: 1.01.001 for the maintained fork release.
+- Added ## X-KeyBindingsProfilerBuild: WotLK 3.3.5a v1.01.001.
+- Preserved the technical WotLK 3.3.5a ## Interface value at 30300.
+- Preserved original ## Author: zimeng.
+- Preserved archival original metadata: version 1.2, author zimeng, interface 30200.
+- Fork author and maintainer are now Sinus_Iridum.
+- Removed AI-related public attribution from distribution-facing metadata/notes/source header.
+
+Fork source remains the original Key Bindings Profiler v1.2.

@@ -1,0 +1,5 @@
+KeyBindingsProfiler v1.01.000
+
+- Added Export and Import buttons.
+- Added a Filter editbox above the profile list.
+- Added Protect/Unlock button.

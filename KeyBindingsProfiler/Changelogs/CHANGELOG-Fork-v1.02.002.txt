@@ -1,0 +1,7 @@
+KeyBindingsProfiler v1.02.002
+
+- Fixes false rollback caused by WotLK key spelling aliases and modifier-order
+  aliases.
+- Keeps transactional apply / verify / rollback safety from v1.02.000.
+- Modifier order is normalized (for example ALT-CTRL-X and CTRL-ALT-X are treated as
+  the same physical key).

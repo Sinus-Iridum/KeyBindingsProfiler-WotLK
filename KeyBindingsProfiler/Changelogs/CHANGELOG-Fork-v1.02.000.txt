@@ -1,0 +1,5 @@
+KeyBindingsProfiler v1.02.000
+
+- Removed executable loadstring-based import entirely.
+- Added profile schema versioning and explicit migration.
+- Added Undo Profile button and /kbp undo <profile>.

@@ -1,0 +1,6 @@
+KeyBindingsProfiler v1.00.001
+
+- Added dark backing plates behind the GUI edit boxes so they render cleanly on the
+  custom dialog backdrop.
+- Added an in-frame scrollbar for the Profiles list.
+- Updated TOC build metadata to v1.00.001.

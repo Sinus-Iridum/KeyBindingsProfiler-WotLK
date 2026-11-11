@@ -1,0 +1,46 @@
+Key Bindings Profiler - WotLK Fork v1.03.000
+
+Standalone GUI redesign
+
+This is a feature release built from the accepted v1.02.002 binding engine.
+The keybinding/profile core behavior is intentionally preserved; the main change is the standalone interface.
+
+GUI reference scan
+- Reviewed Skinner b3.12340.16 for layered skin/backdrop organization and minimalist frame treatment.
+- Reviewed kgPanels 1.5.4.3 for panel composition, clear framing, and movable native-frame patterns.
+- Reviewed ElvUI 6.09 for flat dark panels, one-pixel borders, restrained accent colors, consistent button states, and compact information hierarchy.
+- The KBP interface is an original native-WoW implementation. No external UI library or runtime dependency was added.
+
+New standalone interface
+- Replaced the old single-panel dialog with a 920x620 standalone dark UI.
+- Added a dedicated title bar, custom close button, accent line, footer/status strip, and persistent left navigation.
+- Added four pages: Profiles, Workbench, Recovery, and Help / About.
+- Added an always-available binding-target control in the sidebar.
+
+Profiles page
+- Modern split layout with a searchable profile list and selected-profile detail panel.
+- Custom in-frame profile scrollbar retained and restyled.
+- Selected profile is highlighted instead of relying on a text prefix.
+- Existing Save Snapshot, Preview, Exact Restore, Merge Restore, Protect/Unlock, Copy, Rename, Delete, and Undo Profile actions are preserved.
+- Added clearer transactional-restore status messaging.
+
+Workbench page
+- Dedicated Preview / Diff / Transfer work area.
+- Exact-preview toggle and refresh control.
+- Export Selected, Import-as-name, Select All, and Clear controls.
+- Uses the existing safe KBP_WOTLK_2 import/export format.
+
+Recovery page
+- Dedicated cards for Restore Binding Backup, Undo Profile Revision, Clear Unprotected Profiles, and Restore Missing Profiles.
+- Added an at-a-glance explanation of KBP's restore safety model.
+
+Help / About page
+- Added build/original/fork metadata summary.
+- Added quick slash-command reference.
+
+Compatibility / metadata
+- Standard ## Version remains the original addon version: 1.2.
+- Fork version is ## X-Fork-Version: 1.03.000.
+- Active technical interface remains 30300 for WotLK 3.3.5a.
+- Original interface metadata remains archived as X-Original-Interface: 30200.
+- Original author remains zimeng. Fork author and maintainer remain Sinus_Iridum.

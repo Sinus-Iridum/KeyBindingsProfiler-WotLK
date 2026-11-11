@@ -1,0 +1,25 @@
+Key Bindings Profiler - WotLK Fork v1.01.000
+
+Selected upgrade set:
+
+2. Better preview / diff details
+- Preview output is now grouped into Changed, Added from profile, and Cleared by exact restore sections.
+- Merge preview shows extra current bindings that will be kept instead of cleared.
+
+3. Export / import profile string
+- Added Export and Import buttons.
+- Export places a KBP_WOTLK_1 string in the Preview / Diff / Export / Import box.
+- Import reads a KBP_WOTLK_1 string from that same box.
+- New/copy name can override the imported profile name.
+
+5. Search/filter profile list
+- Added a Filter editbox above the profile list.
+- Profile count shows filtered/total counts while a filter is active.
+- Existing in-frame scrollbar and mouse-wheel scrolling remain.
+
+6. Protected profiles
+- Added Protect/Unlock button.
+- Protected profiles are marked with [P].
+- Protected profiles cannot be overwritten, renamed, deleted, imported over, or cleared by Clear Saved Profiles unless unlocked first.
+
+TOC/build version updated to v1.01.000.

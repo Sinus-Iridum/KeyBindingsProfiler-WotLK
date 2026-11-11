@@ -1,0 +1,3 @@
+KeyBindingsProfiler v1.2
+
+- Release details unavailable.

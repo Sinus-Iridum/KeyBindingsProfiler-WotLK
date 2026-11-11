@@ -1,0 +1,6 @@
+KeyBindingsProfiler v1.01.001
+
+- Restored the standard WoW ## Version field to the verified original addon version:
+  1.2.
+- Added ## X-Fork-Version: 1.01.001 for the maintained fork release.
+- Added ## X-KeyBindingsProfilerBuild: WotLK 3.3.5a v1.01.001.

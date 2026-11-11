@@ -1,0 +1,4 @@
+KeyBindingsProfiler v1.03.000
+
+- Replaced the old dialog with a standalone window for profiles, the workbench,
+  recovery, and help.

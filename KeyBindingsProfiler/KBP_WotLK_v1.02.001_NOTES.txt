@@ -1,0 +1,16 @@
+Key Bindings Profiler - WotLK Fork v1.02.001
+
+Hotfix: remove registry-based restore blocker
+
+- Removed the v1.02.000 preflight rule that blocked restores when a saved binding action was not returned by the current GetBinding() registry scan.
+- WotLK addons can legitimately use custom binding action names that are valid even when a simple registry scan does not enumerate them.
+- Exact and Merge restores now attempt those saved actions normally.
+- The existing transactional restore remains authoritative: KBP applies the target map, verifies the actual result, verifies persistence after SaveBindings(), and rolls back to the pre-restore snapshot if application or persistence verification fails.
+- Preview no longer labels registry-missing actions as blocking/unrecognized actions.
+- Structural profile safety checks remain: invalid profile data, duplicate-key conflicts, empty profiles, and implausibly large profiles are still blocked.
+- No other v1.02.000 behavior was intentionally changed.
+
+Metadata:
+- Original compatibility-facing version remains ## Version: 1.2.
+- Fork release version is ## X-Fork-Version: 1.02.001.
+- Fork author/maintainer: Sinus_Iridum.

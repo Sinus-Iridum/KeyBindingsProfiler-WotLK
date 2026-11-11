@@ -1,0 +1,46 @@
+Key Bindings Profiler - WotLK Fork v1.02.000
+
+Binding-safety hardening release based on the accepted v1.01.001 build.
+Fork source remains original Key Bindings Profiler v1.2.
+
+Core binding engine
+- New schema 2 binding snapshots store every discovered key for each action instead of only key1/key2.
+- Existing fork/original key1/key2 profiles migrate automatically to schema 2.
+- Captures ordinary bindings plus direct SPELL / ITEM / MACRO / CLICK actions through key-level GetBindingAction scanning.
+- Exact and Merge restore now use key-level simulation and verification.
+- Restore is transactional: apply failures or verification mismatches trigger rollback before the result is kept.
+- SaveBindings persistence is reloaded and verified; persistence mismatch triggers target-set rollback.
+- Account/Character targeting now loads and snapshots the actual target set, then restores the previously active set and its unsaved in-memory state.
+- Restore Backup follows the binding set stored in the restore point instead of whichever target button happens to be selected.
+- Unregistered/stale addon binding actions are shown in Preview and block restore by default.
+
+Import / export security
+- Removed executable loadstring-based import entirely.
+- New portable format: KBP_WOTLK_2.
+- New format is parsed as data only and uses percent encoding for keys/actions.
+- Legacy KBP_WOTLK_1 exports remain importable through a strict non-executing literal parser.
+- Portable exports no longer include source character/realm identity metadata.
+
+Profile safety
+- Added profile schema versioning and explicit migration.
+- Save overwrite, Delete, and Rename now preserve revision history.
+- Undo Profile restores the newest saved revision for a profile.
+- Clear Saved Profiles keeps up to 5 clear-backup snapshots and no longer overwrites the keybinding Restore Backup.
+- Repeating Clear with nothing to remove no longer destroys the useful previous clear backup.
+- Restore Profiles never overwrites existing/protected profiles; collisions are skipped.
+- Protected profiles remain protected from overwrite/delete/rename/clear and clear-backup restore collisions.
+- New profile names are case-insensitively collision-checked while preserving existing legacy names.
+
+Preview / UX
+- Preview compares physical keys, so Merge mode now accurately shows reassignment without falsely reporting unrelated extras as removed.
+- Preview reports blocking profile errors and unregistered actions.
+- Profile info shows schema version.
+- Protect/Unlock label updates when the profile-name field is edited manually.
+- Added Undo Profile button and /kbp undo <profile>.
+- Existing custom dark editboxes and in-frame profile scrollbar are preserved.
+
+Metadata
+- Standard compatibility-facing ## Version remains original 1.2.
+- Fork release version is ## X-Fork-Version: 1.02.000.
+- Fork author/maintainer remains Sinus_Iridum.
+- Technical client target remains Interface 30300; original Interface 30200 remains archived in X-Original-Interface.

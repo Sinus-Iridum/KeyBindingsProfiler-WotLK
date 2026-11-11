@@ -1,0 +1,6 @@
+KeyBindingsProfiler v1.02.001
+
+- Removed the v1.02.000 preflight rule that blocked restores when a saved binding
+  action was not returned by the current GetBinding() registry scan.
+- Exact and Merge restores now attempt those saved actions normally.
+- Preview no longer labels registry-missing actions as blocking/unrecognized actions.
